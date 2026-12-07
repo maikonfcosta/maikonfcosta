@@ -7,16 +7,16 @@
 
   <p align="center">
     <a href="https://maikonfcosta.github.io/portfolio/" target="_blank">
-      <img src="https://img.shields.io/badge/🎲_Live_Portfolio-Tabletop_&_TCG-0284c7?style=flat-square&logoColor=white" alt="Live Portfolio" />
+      <img src="assets/badges/portfolio.svg" alt="Live Portfolio: Tabletop &amp; TCG" height="28" />
     </a>
     <a href="https://www.linkedin.com/in/maikonfcosta/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Maikon_Costa-0ea5e9?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="assets/badges/linkedin.svg" alt="LinkedIn: Maikon Costa" height="28" />
     </a>
     <a href="mailto:maikonfcosta@gmail.com">
-      <img src="https://img.shields.io/badge/Email-maikonfcosta@gmail.com-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+      <img src="assets/badges/email.svg" alt="Email: maikonfcosta@gmail.com" height="28" />
     </a>
-    <img src="https://img.shields.io/badge/Base-Valinhos%2C_SP_(Remote)-1e293b?style=flat-square&logoColor=white" alt="Location" />
-    <img src="https://img.shields.io/badge/Status-Building_&_Open_to_Chat-0f766e?style=flat-square&logoColor=white" alt="Status" />
+    <img src="assets/badges/location.svg" alt="Base: Valinhos, SP (Remote)" height="28" />
+    <img src="assets/badges/status.svg" alt="Status: Building &amp; Open to Chat" height="28" />
   </p>
 
 </div>
@@ -89,11 +89,11 @@ All projects below are fully open source, running on live CI/CD, and backed by r
 ```mermaid
 timeline
     title Career Progression & Campaign Milestones
-    section 2014 - 2023 : Bosch Service Solutions : From Operations to Pioneering RPA Developer
-    section 2023 - 2025 : BRQ Digital Solutions : RPA Consultant (Credit-life bot: 7 days to 1 day)
-    section 2025 - 2026 : Unimed Porto Alegre : Systems Analyst / Healthcare RPA Developer
-    section Jan - Sep 2026 : Fintech Fluxo : Senior QA Engineer (6 products · ~3,400 CI tests · 0% flakiness)
-    section Present : Open Source & Consulting : Test Architecture, Playwright & Deterministic CI/CD
+    2014 - 2023 : Bosch Service Solutions : From Operations to Pioneering RPA Developer
+    2023 - 2025 : BRQ Digital Solutions : RPA Consultant (Credit-life bot — 7 days to 1 day)
+    2025 - 2026 : Unimed Porto Alegre : Systems Analyst / Healthcare RPA Developer
+    Jan - Sep 2026 : Fintech Fluxo : Senior QA Engineer (6 products · ~3,400 CI tests · 0% flakiness)
+    Present : Open Source & Consulting : Test Architecture, Playwright & Deterministic CI/CD
 ```
 
 * **Round 04 · Present | Open Source & Test Architecture:** Crafting open-source test tooling, helping teams untangle flaky CI pipelines, and consulting on Playwright test architecture.
@@ -108,14 +108,7 @@ timeline
 ## 🧰 Component Box · Tech Stack
 
 <div align="center">
-
-| Tray | Tools & Technologies |
-| :--- | :--- |
-| **QA & Test Automation** | ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Testing Library](https://img.shields.io/badge/Testing%20Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white) ![MSW](https://img.shields.io/badge/MSW-FF6A33?style=flat-square) ![OpenAPI](https://img.shields.io/badge/OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black) ![Locust](https://img.shields.io/badge/Locust-3C8D2F?style=flat-square) ![Axe Core](https://img.shields.io/badge/Axe--Core-007ACC?style=flat-square) |
-| **DevOps & Observability** | ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white) ![SonarCloud](https://img.shields.io/badge/SonarCloud-F3705A?style=flat-square&logo=sonarqubecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white) |
-| **RPA & Process Engineering** | ![Automation Anywhere](https://img.shields.io/badge/Automation%20Anywhere-FF5A00?style=flat-square) ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white) ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square) ![Python Bots](https://img.shields.io/badge/Python%20Bots-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Languages & Core Stacks** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C# .NET 8](https://img.shields.io/badge/C%23%20.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-CC292B?style=flat-square&logo=sqlite&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![MCP Protocol](https://img.shields.io/badge/MCP-111111?style=flat-square) |
-
+  <img src="assets/tech-stack.svg" alt="Tech Stack: Playwright, Vitest, xUnit, Pytest, Testing Library, MSW, OpenAPI, Locust, Axe-Core, Azure DevOps, GitHub Actions, Datadog, SonarCloud, Docker, Grafana, Sentry, Automation Anywhere, UiPath, Power Automate, Python Bots, TypeScript, Python, C# .NET 8, SQL, Next.js, Claude Code, MCP Protocol" width="100%" />
 </div>
 
 ---

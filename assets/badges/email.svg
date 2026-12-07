@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="28" viewBox="0 0 222 28" role="img" aria-label="Email: maikonfcosta@gmail.com">
+  <title>Email: maikonfcosta@gmail.com</title>
+  <rect width="222" height="28" rx="4" fill="#0f172a" />
+  <rect x="0" y="0" width="64" height="28" rx="4" fill="#1e293b" />
+  <rect x="60" y="0" width="4" height="28" fill="#1e293b" />
+  <rect x="64" y="0" width="158" height="28" rx="4" fill="#334155" />
+  <rect x="64" y="0" width="4" height="28" fill="#334155" />
+  <rect x="0.5" y="0.5" width="221" height="27" rx="3.5" fill="none" stroke="#475569" stroke-width="1" />
+  <!-- Envelope icon -->
+  <rect x="10" y="8.5" width="14" height="11" rx="1.8" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M10.8 9.5 L17 14.2 L23.2 9.5" fill="none" stroke="#cbd5e1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="29" y="18" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Email</text>
+  <text x="143" y="18" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">maikonfcosta@gmail.com</text>
+</svg>
