@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="28" viewBox="0 0 218 28" role="img" aria-label="Status: Building &amp; Open to Chat">
+  <title>Status: Building &amp; Open to Chat</title>
+  <rect width="218" height="28" rx="4" fill="#0f172a" />
+  <rect x="0" y="0" width="68" height="28" rx="4" fill="#1e293b" />
+  <rect x="64" y="0" width="4" height="28" fill="#1e293b" />
+  <rect x="68" y="0" width="150" height="28" rx="4" fill="#0f766e" />
+  <rect x="68" y="0" width="4" height="28" fill="#0f766e" />
+  <rect x="0.5" y="0.5" width="217" height="27" rx="3.5" fill="none" stroke="#334155" stroke-width="1" />
+  <!-- Online status dot -->
+  <circle cx="16" cy="14" r="4" fill="#10b981" />
+  <text x="26" y="18" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Status</text>
+  <text x="143" y="18" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">Building &amp; Open to Chat</text>
+</svg>
